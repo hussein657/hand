@@ -1,0 +1,33 @@
+{
+  "num_samples": 200,
+  "num_words": 10,
+  "words": [
+    "bad",
+    "good",
+    "hello",
+    "help",
+    "no",
+    "please",
+    "sorry",
+    "stop",
+    "thanks",
+    "yes"
+  ],
+  "split_distribution": {
+    "train": 130,
+    "val": 40,
+    "test": 30
+  },
+  "samples_per_word": {
+    "bad": 20,
+    "good": 20,
+    "hello": 20,
+    "help": 20,
+    "no": 20,
+    "please": 20,
+    "sorry": 20,
+    "stop": 20,
+    "thanks": 20,
+    "yes": 20
+  }
+}

@@ -1,0 +1,7 @@
+# اكتب هذا الأمر في PowerShell:
+
+cmd /c run_download.bat
+
+# أو استخدم هذا الأمر المباشر:
+
+C:\Users\HP\OneDrive\Desktop\hand\.venv\Scripts\python.exe C:\Users\HP\OneDrive\Desktop\hand\download_from_signasl.py

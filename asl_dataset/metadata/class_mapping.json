@@ -1,0 +1,27 @@
+{
+  "word_to_idx": {
+    "bad": 0,
+    "good": 1,
+    "hello": 2,
+    "help": 3,
+    "no": 4,
+    "please": 5,
+    "sorry": 6,
+    "stop": 7,
+    "thanks": 8,
+    "yes": 9
+  },
+  "idx_to_word": {
+    "0": "bad",
+    "1": "good",
+    "2": "hello",
+    "3": "help",
+    "4": "no",
+    "5": "please",
+    "6": "sorry",
+    "7": "stop",
+    "8": "thanks",
+    "9": "yes"
+  },
+  "num_classes": 10
+}

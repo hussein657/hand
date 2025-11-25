@@ -1,0 +1,271 @@
+{
+  "source": "SignASL.org",
+  "url": "https://www.signasl.org",
+  "total_words": 65,
+  "words": {
+    "hello": {
+      "videos_downloaded": 9,
+      "status": "success"
+    },
+    "goodbye": {
+      "videos_downloaded": 12,
+      "status": "success"
+    },
+    "thank-you": {
+      "videos_downloaded": 11,
+      "status": "success"
+    },
+    "thanks": {
+      "videos_downloaded": 11,
+      "status": "success"
+    },
+    "please": {
+      "videos_downloaded": 9,
+      "status": "success"
+    },
+    "sorry": {
+      "videos_downloaded": 21,
+      "status": "success"
+    },
+    "yes": {
+      "videos_downloaded": 15,
+      "status": "success"
+    },
+    "no": {
+      "videos_downloaded": 15,
+      "status": "success"
+    },
+    "maybe": {
+      "videos_downloaded": 8,
+      "status": "success"
+    },
+    "welcome": {
+      "videos_downloaded": 5,
+      "status": "success"
+    },
+    "help": {
+      "videos_downloaded": 29,
+      "status": "success"
+    },
+    "want": {
+      "videos_downloaded": 18,
+      "status": "success"
+    },
+    "need": {
+      "videos_downloaded": 10,
+      "status": "success"
+    },
+    "go": {
+      "videos_downloaded": 47,
+      "status": "success"
+    },
+    "come": {
+      "videos_downloaded": 12,
+      "status": "success"
+    },
+    "eat": {
+      "videos_downloaded": 17,
+      "status": "success"
+    },
+    "drink": {
+      "videos_downloaded": 14,
+      "status": "success"
+    },
+    "sleep": {
+      "videos_downloaded": 8,
+      "status": "success"
+    },
+    "work": {
+      "videos_downloaded": 24,
+      "status": "success"
+    },
+    "play": {
+      "videos_downloaded": 36,
+      "status": "success"
+    },
+    "stop": {
+      "videos_downloaded": 36,
+      "status": "success"
+    },
+    "start": {
+      "videos_downloaded": 21,
+      "status": "success"
+    },
+    "happy": {
+      "videos_downloaded": 11,
+      "status": "success"
+    },
+    "sad": {
+      "videos_downloaded": 12,
+      "status": "success"
+    },
+    "angry": {
+      "videos_downloaded": 13,
+      "status": "success"
+    },
+    "scared": {
+      "videos_downloaded": 7,
+      "status": "success"
+    },
+    "love": {
+      "videos_downloaded": 14,
+      "status": "success"
+    },
+    "hate": {
+      "videos_downloaded": 11,
+      "status": "success"
+    },
+    "good": {
+      "videos_downloaded": 25,
+      "status": "success"
+    },
+    "bad": {
+      "videos_downloaded": 19,
+      "status": "success"
+    },
+    "beautiful": {
+      "videos_downloaded": 8,
+      "status": "success"
+    },
+    "ugly": {
+      "videos_downloaded": 13,
+      "status": "success"
+    },
+    "mother": {
+      "videos_downloaded": 11,
+      "status": "success"
+    },
+    "father": {
+      "videos_downloaded": 10,
+      "status": "success"
+    },
+    "sister": {
+      "videos_downloaded": 12,
+      "status": "success"
+    },
+    "brother": {
+      "videos_downloaded": 21,
+      "status": "success"
+    },
+    "family": {
+      "videos_downloaded": 17,
+      "status": "success"
+    },
+    "friend": {
+      "videos_downloaded": 15,
+      "status": "success"
+    },
+    "baby": {
+      "videos_downloaded": 29,
+      "status": "success"
+    },
+    "child": {
+      "videos_downloaded": 28,
+      "status": "success"
+    },
+    "today": {
+      "videos_downloaded": 9,
+      "status": "success"
+    },
+    "tomorrow": {
+      "videos_downloaded": 11,
+      "status": "success"
+    },
+    "yesterday": {
+      "videos_downloaded": 14,
+      "status": "success"
+    },
+    "now": {
+      "videos_downloaded": 11,
+      "status": "success"
+    },
+    "later": {
+      "videos_downloaded": 17,
+      "status": "success"
+    },
+    "morning": {
+      "videos_downloaded": 17,
+      "status": "success"
+    },
+    "afternoon": {
+      "videos_downloaded": 12,
+      "status": "success"
+    },
+    "evening": {
+      "videos_downloaded": 6,
+      "status": "success"
+    },
+    "night": {
+      "videos_downloaded": 21,
+      "status": "success"
+    },
+    "what": {
+      "videos_downloaded": 17,
+      "status": "success"
+    },
+    "where": {
+      "videos_downloaded": 10,
+      "status": "success"
+    },
+    "when": {
+      "videos_downloaded": 11,
+      "status": "success"
+    },
+    "who": {
+      "videos_downloaded": 15,
+      "status": "success"
+    },
+    "why": {
+      "videos_downloaded": 15,
+      "status": "success"
+    },
+    "how": {
+      "videos_downloaded": 15,
+      "status": "success"
+    },
+    "one": {
+      "videos_downloaded": 12,
+      "status": "success"
+    },
+    "two": {
+      "videos_downloaded": 9,
+      "status": "success"
+    },
+    "three": {
+      "videos_downloaded": 10,
+      "status": "success"
+    },
+    "four": {
+      "videos_downloaded": 10,
+      "status": "success"
+    },
+    "five": {
+      "videos_downloaded": 8,
+      "status": "success"
+    },
+    "six": {
+      "videos_downloaded": 8,
+      "status": "success"
+    },
+    "seven": {
+      "videos_downloaded": 9,
+      "status": "success"
+    },
+    "eight": {
+      "videos_downloaded": 8,
+      "status": "success"
+    },
+    "nine": {
+      "videos_downloaded": 7,
+      "status": "success"
+    },
+    "ten": {
+      "videos_downloaded": 9,
+      "status": "success"
+    }
+  },
+  "download_date": "2025-11-24 21:38:38",
+  "total_downloaded": 955,
+  "successful_words": 65,
+  "failed_words": []
+}
